@@ -1,2 +1,2 @@
-# open-code-toolkit
+Open Code Toolkit项目愿景 (Open Code Vision)Open Code Toolkit 旨在构建一套标准化的开源协作工具链。我们深信代码应当是透明、可重用且易于扩展的。本项目作为“Open Code”方案的一部分，致力于提供模块化的组件，降低开发者在操作系统构建与协作过程中的门槛。项目结构本项目严格遵循 OpenCode-Office-OS-V1.2.3 规范，组织结构如下：global-config/: 存放项目的核心全局配置文件。  global-skills/: 存放各种可扩展的技能模块，包括：algorithmic-art/: 算法艺术生成器组件。  analyst/: 数据分析辅助工具。  android-native-dev/: Android 原生开发参考与辅助。  brainstorming/: 脑暴与协作辅助工具集。  brand/: 品牌规范与资产管理工具。  canvas-design/: 画布设计与字体资源。  # open-code-toolkit
 An open-source office operating system prototype, currently maintained as a personal project. Contributions and feedback are highly welcomed!
